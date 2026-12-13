@@ -1,0 +1,9 @@
+{
+  "name": "dev",
+  "description": "Desenvolvimento e manutenção de aplicações: orquestrador que economiza tokens e audita cada entrega",
+  "version": "0.1.0",
+  "author": {
+    "name": "LeandroOlczyk",
+    "url": "https://github.com/LeandroOlczyk"
+  }
+}

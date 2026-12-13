@@ -1,0 +1,15 @@
+{
+  "name": "leandroolczyk-skills",
+  "description": "Skills de Leandro Olczyk para desenvolvimento de software com Claude",
+  "owner": {
+    "name": "LeandroOlczyk",
+    "url": "https://github.com/LeandroOlczyk"
+  },
+  "plugins": [
+    {
+      "name": "dev",
+      "source": "./plugins/dev",
+      "description": "Desenvolvimento e manutenção de aplicações: orquestrador que economiza tokens e audita cada entrega"
+    }
+  ]
+}
